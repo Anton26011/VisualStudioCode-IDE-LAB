@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>20 element</title>
+    <link rel="stylesheet" href="style.css">
     <style>
         h1 {
             font-family: bauhaus, sans-serif;
@@ -15,9 +16,11 @@
 
     <h2 style="color: blue;">Detta är en mindre rubrik, underrubrik i blå text</h2>
 
-    <p>Detta är den vanligaste, alltså en paragraf</p>
+    <p style="font-size: 24px;">Detta är den vanligaste, alltså en paragraf som har storlek 24px</p>
 
-    <a href="https://www.mdu.se">Detta är en länk (mdu.se)</a>
+    <p>Här testar vi <span class="viktigt">highlight</span> med hjälp av <u>span</u></p>
+
+    <a href="https://www.mdu.se">Detta är en länk (mdu.se)</a> 
 
     <ul>
         <li>Ordnad 1</li>
@@ -34,9 +37,12 @@
         console.log("Hej världen!");
     </script>
 
-    <div>En div</div>
-
-    <span>En span</span>
+<p>Här kommer en div:</p>
+    <div id="myDiv">
+        <a href="https://www.mdu.se">MDU</a>
+        <a href="https://www.google.com">Google</a>
+        <a href="https://www.github.com">GitHub</a>
+    </div>
 
     <p>Här kommer en tabell:</p>
 
@@ -46,24 +52,24 @@
             <th>Andra raden</th>
         </tr>
         <tr>
-            <td>10 kodis bitar</td>
+            <td>10 kodis</td>
             <td>2 bröd</td>
         </tr>
     </table>
 
-    <button>En knapp</button>
+    <p></p><button>En knapp</button></p>
 
-    <nav>nav</nav>
+    <p><nav>nav</nav></p>
 
-    <footer>footer</footer>
+    <p><footer>footer</footer></p>
 
-    <header>header</header>
+    <p><header>header</header></p>
 
-    <section>section</section>
+    <p><section>section</section></p>
 
-    <article>article</article>
+    <p><article>article</article></p>
 
-    <aside>aside</aside>
+    <p><aside>aside</aside></p>
 
     <form>
         <label for="name">Namn:</label>
