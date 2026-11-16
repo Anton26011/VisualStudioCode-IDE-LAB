@@ -14,7 +14,7 @@
 </head>
 
 <body>
-    <h1>Här är det första elementet, alltså en heading, rubrik i bauhaus typsnitt</h1>
+    <h1>Här är det första elementet, alltså en heading, rubrik i bauhaus typsnitt, tillsammans med en <u>embedded style</u></h1>
 
     <h2 style="color: blue;">Detta är en mindre rubrik, underrubrik i blå text</h2>
 
@@ -39,12 +39,16 @@
         console.log("Hej världen!");
     </script>
 
-    <p>Här kommer en div:</p>
+    <p>Dessa länkar har ett id alltså en div:</p>
     <div id="myDiv">
         <a href="https://www.mdu.se">MDU</a>
         <a href="https://www.google.com">Google</a>
-        <a href="https://www.github.com">GitHub</a>
+        <a href="https://www.github.com" style="color: red;"">GitHub</a>
     </div>
+
+    <p><div style="background-color: lightblue;">
+    Detta är en ruta.
+    </div></p>
 
     <p>Här kommer en tabell:</p>
 
@@ -59,30 +63,42 @@
         </tr>
     </table>
 
-    <p></p><button>En knapp</button></p>
+    <button style="background-color: green; color: white;">
+    Klicka här
+    </button>
 
-    <p>
-    <nav>nav</nav>
+    <p style="text-align: center;">
+    Denna text är centrerad.
+    </p>
+
+    <p style="text-align: right;">Text till höger</p>
+
+    <p style="text-decoration: line-through;">Genomstruken text</p>
+
+    <h2 style="text-shadow: 2px 2px gray;">Rubrik med skugga</h2>
+
+    <p style="text-transform: uppercase;">denna text blir versaler</p>
+
+    <p style="border: 2px solid black;">Text med ram</p>
+
+    <p style="border: 2px solid blue; border-radius: 10px;">
+    Rundade hörn
+    </p>
+
+    <h2 style="color: blue; background-color: lightgray; text-align: center;">
+    Min snygga rubrik
+    </h2>
+
+    <div style="border: 1px solid black; padding: 20px;">
+    Text med luft runt sig
+    </div>
+
+    <p style="letter-spacing: 5px;">
+    Hej världen!
     </p>
 
     <p>
-    <footer>footer</footer>
-    </p>
-
-    <p>
-    <header>header</header>
-    </p>
-
-    <p>
-    <section>section</section>
-    </p>
-
-    <p>
-    <article>article</article>
-    </p>
-
-    <p>
-    <aside>aside</aside>
+    <aside>aside, funkar som kompletterande information, berättar för webbläsaren att texten inuti inte är en del av huvudinnehållet</aside>
     </p>
 
     <form>
